@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://modmate-backend-h3n7.onrender.com',
   timeout: 10000,
 })
 
